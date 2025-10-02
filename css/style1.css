@@ -1,0 +1,93 @@
+body {
+
+    margin: 0;
+    padding: 20px;
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+.filaGrande {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 30px;
+    gap: 30px;
+}
+
+.filaPequena {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 30px;
+}
+
+.grande {
+    flex: 70%;
+    height: 525px;
+}
+
+.mediana {
+    flex: 30%;
+    height: 525px;
+}
+
+.mediano {
+    flex: 33.3%;
+    height: 430px;
+}
+
+.tarjeta {
+    background-color: white;
+    border: 2px solid #ddd;
+    border-radius: 2px;
+    padding: 15px;
+}
+
+.grande img {
+    width: 100%;
+    height: 370px;
+    border-radius: 1px;
+    object-fit: cover;
+}
+
+.mediana img {
+    width: 100%;
+    height: 220px;
+    border-radius: 1px;
+    object-fit: cover;
+}
+
+.tajeta h2 {
+    font-size: 18px;
+    margin: 15px 0 10px;
+}
+
+.tarjeta p {
+    font-size: 14px;
+    color: #555;
+}
+
+.botonGrande {
+    width: 100%;
+    height: 40px;
+    background-color: gray;
+    color: white;
+    border: none;
+    margin-top: 10px;
+    margin-left: 0px;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+
+.botonMediano {
+    width: 100%;
+    height: 40px;
+    background-color: gray;
+    color: white;
+    border: none;
+    margin-top: 10px;
+    margin-left: 0px;
+    font-size: 16px;
+    cursor: pointer;
+}

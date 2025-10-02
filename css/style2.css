@@ -1,0 +1,113 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: #333;
+    margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.navbar > .logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.navbar > .menu > a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+}
+
+.navbar > .menu > .btn {
+  background: #33010e;
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+
+.imagen {
+  background: url('../recursos/imagenesEj2/img7.webp');   
+  background-position: center;       
+  background-size: cover;
+  background-repeat: no-repeat;  
+  color: black;
+  padding: 100px 50px;
+}
+
+.imagen > h1 {
+  font-size: 36px;
+}
+
+.imagen > p {
+  font-size: 20px;
+}
+
+.imagen > small {
+  display: block;
+  margin: 10px 0;
+}
+
+.imagen > .btn {
+  background: #33010e;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+.lugares {
+  padding: 50px;
+  text-align: center;
+}
+
+.lugares > h2 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.lugares > p {
+  color: gray;
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 33% 33% 33%;
+  gap: 20px;
+}
+
+.grid > .tarjeta {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.tarjeta > img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.tarjeta > h3 {
+  margin: 10px 0;
+}
+
+.tarjeta > .btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: white;
+  color: black;
+  border-radius: 20px;
+  text-decoration: none;
+  border: 2px solid gray;
+}
